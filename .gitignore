@@ -1,0 +1,88 @@
+```
+# Dependency directories
+vendor/
+node_modules/
+
+# Build artifacts and compiled files
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.a
+*.class
+
+# Distribution and build directories
+dist/
+build/
+target/
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Web assets that might be built/generated
+assets/bower_components/
+assets/dist/
+assets/css/*.min.css
+assets/js/*.min.js
+*.min.css
+*.min.js
+
+# CodeIgniter specific
+application/cache/
+application/logs/
+system/database/backup/
+
+# Backup and temp files
+*.bak
+*.tmp
+*.temp
+~$*
+
+```
